@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Road Signs</title>
+    <link rel="shortcut icon" href="./assets/images/road-sign.png" type="image/x-icon">
+</head>
+<body>
+
+    <main>
+        <section class="signs">
+            <div class="container">
+                <div class="signs_wrapper js-wrapper">
+                    <div class="signs-wrapper_items">
+                        urinishlar soni :
+                        <span class="signs_count js-rest-point"></span>
+                    </div>
+                    <div class="signs-wrapper_items">
+                        ball :
+                        <span class="signs_count js-point"></span>
+                    </div>
+                    <div class="signs-wrapper_items">
+                        qolgan urinishlar soni :
+                        <span class="signs_count js-count"></span>
+                    </div>  
+                    <div class="signs-wrapper_items">
+                        qoldi :
+                        <span class="signs_count js-time"></span>
+                    </div>
+                </div>
+                <h2 class="signs_title js-title"></h2>
+                <ul class="js-list signs_list"></ul>
+            </div>
+            <div class="signs_game_over js-game-over">
+                 <div class="signs-game-over_wrapper">
+                    <div class="signs-game-over_items">
+                        urinishlar soni :
+                        <span class="signs_count js-game-over-rest_point"></span>
+                    </div>
+                    <div class="signs-game-over_items">
+                        ball :
+                        <span class="signs_count js-game-over_point"></span>
+                    </div>
+                 </div>
+                <div class="signs-btn_wrapper  js-game-over-btn"> 
+                    <button class="signs_btn js-btn">Play again <img src="/assets/images/replay.svg" class="signs-btn_img"></button>
+            </div>
+        </div>
+        <div class="signs_you-win js-you-win">
+            <div class="signs_you-win_wrapper">
+                <div class="signs-you-win_items">
+                     urinishlar soni :
+                    <span class="signs_count js-you-win-rest_point"></span>
+                </div>
+                <div class="signs-you-win_items">
+                     Ball :
+                    <span class="signs_count js-you-win-point"></span>
+                </div>
+            </div>
+            <div class="signs-win-btn_wrapper js-you-win-btn">
+                 <button class="signs-win_btn js-win-btn">Play again <img src="/assets/images/replay.svg" class="signs-win-btn_img"></button>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <template class="js-template">
+    <li class="signs_item js-signs-item">
+        <div class="signs-item_inner js-inner_item"><img alt="img" class="signs_img js-img"></div>
+    </li>        
+    </template>
+
+    <script src="./assets/scripts/data.js"></script>
+    <script src="./assets/scripts/main.js"></script>
+</body>
+</html>

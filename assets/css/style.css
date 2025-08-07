@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*,
+::before,
+::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    background-image: url("/assets/images/back-to-future.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    margin: 0;
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: 16px;     
+}
+
+.signs_list {
+    margin-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 30px;
+}
+
+.signs_item {
+    min-height: 180px;
+}
+
+.signs-item_inner {
+    border-radius: 16px;
+    padding: 8px;
+    height: 100%;
+    text-align: center;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.signs_title {
+    margin-bottom: 40px;
+    padding: 12px 24px;
+    text-align: center;
+    font-size: 42px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    color: #fff;
+}
+
+.signs_img {
+    max-width: 100%;
+    width: 100%;
+    height: 180px; 
+    border-radius: 3px;
+}
+
+.signs_wrapper {
+    margin-top: 40px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.signs-wrapper_items {
+    color: #f0ffff;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+.signs_game_over {
+    display: none;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.signs_game-over_img {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.signs-btn_wrapper {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.signs-game-over_wrapper {
+    display: flex;
+    column-gap: 50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #f0ffff;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+.signs_btn {
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 15px;
+    border-radius: 16px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    font-size: 32px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.signs-btn_img {
+    width: 50px;
+    height: 50px;
+}
+
+.signs_you-win {
+    display: none;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+.signs_you-win_wrapper {
+    display: flex;
+    column-gap: 50px;
+    position: absolute;
+    top: 58%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #f0ffff;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+.signs_you-win_img {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.signs-win-btn_wrapper {
+    position: absolute;
+    top: 66%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.signs-win_btn {
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 15px;
+    border-radius: 16px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    font-size: 32px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.signs-win-btn_img {
+    width: 50px;
+    height: 50px;
+}
+
+.shake {
+    animation: shake 0.5s ease forwards;
+}
+
+.cake {
+    animation: cake 0.5s ease;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes cake {
+  0%   { transform: scale(1); }
+  25%  { transform: scale(1.05) rotate(-1deg); }
+  50%  { transform: scale(1.08) rotate(1deg); }
+  75%  { transform: scale(1.05) rotate(-1deg); }
+  100% { transform: scale(1); }
+}
+
+/* Responsive start */
+
+@media only screen and (max-width: 1024px) {
+    .signs_wrapper {
+        flex-wrap: wrap;
+        column-gap: 30px;
+    }
+}
+
+
+@media only screen and (max-width: 840px) {
+    .signs_you-win_img {
+        max-width: 700px;
+        width: 100%;
+    }
+    .signs_you-win_wrapper {
+        top: 60%;
+    }
+    .signs-win-btn_wrapper {
+        top: 70%;
+    }
+}
+
+@media only screen and (max-width: 640px) {
+    body {
+        background-position-x: -500px;
+    }
+    
+    .signs_wrapper {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    .signs_title {
+        font-size: 32px;
+    }
+
+    .signs_img {
+        height: 160px;
+    }
+    
+    .signs-item_inner {
+        cursor: default;
+    }
+
+    .signs-game-over_wrapper {
+        column-gap: 60px;
+    }
+
+    .signs_btn {
+        white-space: nowrap;
+        column-gap: 20px;
+    }
+
+    .signs_game-over_img {
+        max-width: 350px;
+        width: 100%;
+    }
+
+    .signs_you-win_wrapper {
+        top: 55%;
+    }
+
+    .signs-win-btn_wrapper {
+        top: 65%;
+    }
+
+    .signs_you-win_img {
+        top: 40%;
+        max-width: 500px;
+        width: 100%;
+    }
+} 
+
+@media only screen and (max-width: 570px) {
+    .signs_you-win_wrapper {
+        margin-bottom: 20px;
+        top: 58%;
+    }
+
+    .signs-win-btn_wrapper {
+        top: 70%;
+        white-space: nowrap;
+    }
+}
+
+@media only screen and (max-width: 435px) {
+    .signs_you-win_img {
+        top: 44%;
+    }
+}
+
+@media only screen and (max-width: 415px) {
+    .signs-wrapper_items {
+        font-size: 24px;
+    }
+
+    .signs_title {
+        font-size: 28px;
+    }
+}
+
+
+@media only screen and (max-width: 375px) {
+    .signs_list {
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    }
+
+    .signs-wrapper_items {
+        font-size: 22px;
+    }
+
+    .signs_you-win_wrapper {
+        font-size: 22px;
+    }
+
+    .signs-win_btn {
+        font-size: 26px;
+    }
+
+    .signs-game-over_wrapper {
+        font-size: 22px;
+    }
+
+    .signs_btn  {
+        font-size: 26px;
+    }
+}
+
+@media only screen and (max-width: 320px) {
+    .signs_list {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .signs-wrapper_items {
+        font-size: 19px;
+    }
+}
+
+@media only screen and (max-width: 200px) {
+    .signs_list {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+    .signs-wrapper_items {
+        font-size: 17px;
+    }
+
+    .signs_title {
+        font-size: 18px;
+        overflow-wrap: break-word;
+    }
+
+    .signs-game-over_wrapper {
+        flex-direction: column;
+        font-size: 18px;
+    }
+
+    .signs-btn_wrapper {
+        font-size: 18px;
+        flex-direction: column;
+    }
+
+    .signs-win-btn_wrapper {
+        white-space: normal;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .signs-win-btn_img, .signs-btn_img {
+        width: 25px;
+        height: 25px;
+    }
+
+    .signs_you-win_wrapper {
+        font-size: 18px;
+        flex-direction: column;
+    }
+
+    .signs-win_btn {
+        font-size: 22px;
+    }
+
+    .signs-game-over_wrapper {
+        font-size: 22px;
+    }
+
+    .signs_btn  {
+        margin-top: 10px;
+        white-space: normal;
+        font-size: 20px;
+    }
+}
